@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "font-cormorant";
+  src: url("/src/assets/font/Cormorant_Garamond/static/CormorantGaramond-Bold.ttf");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "font-monospace";
+  src: url("/src/assets/font/Space_Mono/SpaceMono-Bold.ttf");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "font-Sora";
+  src: url("/src/assets/font/Sora/Sora-VariableFont_wght.ttf");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "font-poppins";
+  src: url("/src/assets/font/Poppins/Poppins-Light.ttf");
+  font-display: swap;
+}
+
+@theme {
+  --font-custom: "font-cormorant", sans-serif;
+  --font-custom-mono: "font-monospace", sans-serif;
+  --font-custom-sora: "font-Sora", sans-serif;
+  --font-custom-poppins: "font-poppins", sans-serif;
+}
+:root {
+  --primary-dark-blue: #001f4c;
+  --primary-lightblue: #1e76c3;
+  --primary-red: rgba(237, 28, 36, 0.8);
+  --primary-gray: #dedede;
+  --primary-grayblue: #193f62;
+  --primary-black: black;
+  --primary-white: white;
+  --default-transition: all 0.3s ease;
+  --font-sora: "Sora", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+
+  --gradient-bg: linear-gradient(
+    135deg,
+    var(--primary-dark-blue) 3%,
+    var(--primary-lightblue) 97%
+  );
+  --gradient-bg2: linear-gradient(
+    135deg,
+    var(--primary-lightblue) 3%,
+    var(--primary-dark-blue) 97%
+  );
+}
+button {
+  @apply cursor-pointer;
+}
+.hero-section {
+  background-image: url("assets/image/hero-image1.jpg");
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  background-color: var(--primary-white);
+  width: 100%;
+  height: 100%;
+  opacity: 0.1;
+  z-index: 1;
+}
+.hero-section::after {
+  content: "";
+  position: absolute;
+  background-color: var(--color-black);
+  width: 100%;
+  height: 100%;
+  opacity: 0.4;
+  z-index: 0;
+}
+.navbar {
+  background: var(--gradient-bg2);
+  z-index: 999;
+}
+.nav-links {
+  display: none;
+}
