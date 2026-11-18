@@ -81,6 +81,3 @@ button {
   background: var(--gradient-bg2);
   z-index: 999;
 }
-.nav-links {
-  display: none;
-}
