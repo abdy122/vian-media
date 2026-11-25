@@ -19,6 +19,12 @@
   font-display: swap;
 }
 @font-face {
+  font-family: "sora-reguler";
+  src: url("/src/assets/font/Sora/Sora-VariableFont_wght.ttf");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
   font-family: "font-poppins";
   src: url("/src/assets/font/Poppins/Poppins-Light.ttf");
   font-display: swap;
@@ -27,10 +33,9 @@
 @theme {
   --font-custom: "font-cormorant", sans-serif;
   --font-custom-mono: "font-monospace", sans-serif;
-  --font-custom-sora: "font-Sora", sans-serif;
+  --font-custom-sora: "sora-reguler", sans-serif;
   --font-custom-poppins: "font-poppins", sans-serif;
-}
-:root {
+  --sora-regular: "sora-reguler", sans-serif;
   --primary-dark-blue: #001f4c;
   --primary-lightblue: #1e76c3;
   --primary-red: rgba(237, 28, 36, 0.8);
@@ -52,12 +57,21 @@
     var(--primary-lightblue) 3%,
     var(--primary-dark-blue) 97%
   );
+  --gradient-bg3: linear-gradient(
+    135deg,
+    var(--primary-red) 20%,
+    var(--primary-lightblue) 80%
+  );
 }
+
 button {
-  @apply cursor-pointer;
+  @apply cursor-pointer hover:brightness-75 duration-300 transition-all ease-in-out;
 }
+a {
+  @apply duration-300 ease-in transition-all;
+}
+
 .hero-section {
-  background-image: url("assets/image/hero-image1.jpg");
 }
 .hero-section::before {
   content: "";
@@ -78,6 +92,48 @@ button {
   z-index: 0;
 }
 .navbar {
-  background: var(--gradient-bg2);
-  z-index: 999;
+  background: var(--gradient-bg);
+  padding: 1rem;
+}
+.nav-links a:hover {
+  @apply text-red-600;
+}
+
+.service-card {
+  @apply bg-white p-4 w-[85%] h-[300px] flex flex-col text-center justify-center rounded-2xl shadow-2xl hover:bg-black hover:text-white duration-300 transition-all ease-in;
+}
+.service-card h1 {
+  @apply text-3xl font-bold;
+}
+.service-card p {
+  @apply text-[1.3rem];
+}
+
+/* ACHIEVMENT COMPONENTS */
+.achieve-section h2 {
+  @apply text-7xl md:text-9xl;
+}
+.achieve-section div {
+  @apply py-8;
+}
+
+/* FOOTER STYLE DESIGN */
+footer li {
+  @apply gap-4 text-white mt-4 hover:ml-2 transition-all ease-in-out duration-400;
+}
+
+footer h3::after {
+  content: "";
+  width: 50%;
+  height: 3px;
+  background: var(--gradient-bg3);
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+}
+footer p img {
+  @apply w-6 invert-100 brightness-100 h-6;
+}
+footer p {
+  @apply mt-4 text-white flex italic;
 }

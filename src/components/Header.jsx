@@ -1,42 +1,70 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import BookingBtn from "./BookingBtn";
+import menuIcon from "../assets/icon/hamburger.png";
+import closeIcon from "../assets/icon/close.png";
+import { Link } from "react-router-dom";
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
 
   const toggleMenu = () => {
     setIsOpen((prev) => !prev);
   };
 
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 50) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
   return (
     <header>
-      <nav className="navbar flex justify-between py-6 px-6 fixed w-full items-center ">
-        <img
-          src="/src/assets/icon/Logo-Putih.png"
-          width={80}
-          className="md:ml-auto"
-        />
+      <nav
+        className={` flex justify-between px-6 fixed w-full items-center transition-all duration-300 z-50 ${
+          isScrolled
+            ? "navbar"
+            : "py-6 bg-black border-b-[1px] border-[#dede]  "
+        }`}
+      >
+        <a href="#" className="md:ml-auto">
+          <img
+            src="/src/assets/icon/Logo-Putih.png"
+            alt="Logo"
+            className={`transition-all duration-300 ${
+              isScrolled ? "w-14 md:w-[90px]" : "w-20 md:w-[120px]"
+            }`}
+          />
+        </a>
         <ul
           className={`${
             isOpen ? "flex" : "hidden"
-          } md:flex flex-col md:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute md:static top-20 left-0 w-full md:w-auto bg-black/90 md:bg-transparent py-6 md:py-0 md:mx-auto md:items-center`}
+          } md:flex flex-col md:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute md:static ${
+            isScrolled ? "top-16" : "top-20"
+          } left-0 w-full md:w-auto bg-black/90 md:bg-transparent py-6 md:py-0 md:mx-auto md:items-center transition-all duration-300`}
         >
           <li>
-            <a href="#">Beranda</a>
+            <Link to="/">Beranda</Link>
           </li>
           <li>
-            <a href="#">Peralatan</a>
+            <Link to="/Peralatan">Peralatan</Link>
           </li>
           <li>
-            <a href="#">Layanan</a>
+            <Link to="/Layanan">Layanan</Link>
           </li>
           <li>
-            <a href="#">portofolio</a>
+            <Link to="/Portofolio">portofolio</Link>
           </li>
           <li>
-            <a href="#">Kontak</a>
+            <Link to="/Kontak">Kontak</Link>
           </li>
           <li>
-            <a href="#">Profil</a>
+            <Link to="/Profil">Profil</Link>
           </li>
           <BookingBtn />
         </ul>
@@ -44,11 +72,12 @@ export default function Header() {
           type="button"
           onClick={toggleMenu}
           aria-expanded={isOpen}
-          className="hamburger-btn block w-[2rem] md:hidden"
+          className="hamburger-btn block w-[1.5rem] md:hidden"
         >
           <img
-            src="/src/assets/icon/hamburger-menu-svgrepo-com.svg"
-            className="brightness-0 invert hover:brightness-100 invert"
+            src={isOpen ? closeIcon : menuIcon}
+            alt={isOpen ? "Tutup Menu" : "Buka Menu"}
+            className="brightness-0 invert hover:brightness-100"
           />
         </button>
       </nav>
