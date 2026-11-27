@@ -29,12 +29,18 @@
   src: url("/src/assets/font/Poppins/Poppins-Light.ttf");
   font-display: swap;
 }
+@font-face {
+  font-family: "poppins-bold";
+  src: url("/src/assets/font/Poppins/Poppins-ExtraBold.ttf");
+  font-display: swap;
+}
 
 @theme {
   --font-custom: "font-cormorant", sans-serif;
   --font-custom-mono: "font-monospace", sans-serif;
   --font-custom-sora: "sora-reguler", sans-serif;
   --font-custom-poppins: "font-poppins", sans-serif;
+  --poppins-custom-bold: "poppins-bold", sans-serif;
   --sora-regular: "sora-reguler", sans-serif;
   --primary-dark-blue: #001f4c;
   --primary-lightblue: #1e76c3;
@@ -71,7 +77,13 @@ a {
   @apply duration-300 ease-in transition-all;
 }
 
-.hero-section {
+/* .hero-section {
+  background-image: url(/src/assets/image/hero-image1.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+  height: 100vh;
 }
 .hero-section::before {
   content: "";
@@ -81,6 +93,7 @@ a {
   height: 100%;
   opacity: 0.1;
   z-index: 1;
+  top: 0;
 }
 .hero-section::after {
   content: "";
@@ -90,7 +103,7 @@ a {
   height: 100%;
   opacity: 0.4;
   z-index: 0;
-}
+} */
 .navbar {
   background: var(--gradient-bg);
   padding: 1rem;
@@ -100,18 +113,24 @@ a {
 }
 
 .service-card {
-  @apply bg-white p-4 w-[85%] h-[300px] flex flex-col text-center justify-center rounded-2xl shadow-2xl hover:bg-black hover:text-white duration-300 transition-all ease-in;
+  @apply bg-white w-[85%] h-[300px] flex flex-col text-left px-10 justify-center rounded-2xl shadow-2xl hover:bg-black hover:text-white duration-300 transition-all ease-in gap-8 font-custom-poppins py-4;
 }
 .service-card h1 {
   @apply text-3xl font-bold;
 }
 .service-card p {
-  @apply text-[1.3rem];
+  @apply text-[1.1rem] w-[25ch];
+}
+.service-card h3 {
+  @apply text-left text-red-500;
+}
+.service-card div {
+  @apply flex flex-col gap-4;
 }
 
 /* ACHIEVMENT COMPONENTS */
 .achieve-section h2 {
-  @apply text-7xl md:text-9xl;
+  @apply text-5xl md:text-7xl;
 }
 .achieve-section div {
   @apply py-8;
