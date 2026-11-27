@@ -7,11 +7,11 @@ export default function Banner() {
         <p>(01) The Studio</p>
         <div className="md:flex md:gap-24 ">
           <h2 className="text-4xl md:text-6xl">
-            Kreativitas yang Terstruktur dan Terjaga{" "}
+            Kreativitas yang Terstruktur dan Terjaga
             <span className="text-blue-400">Kualitasnya</span>
           </h2>
           <div className="md:flex md:flex-col md:gap-4 md:text-[1.5rem]">
-            <p className="sora-regular md:w-[40ch]">
+            <p className="sora-regular md:w-[40ch] my-6">
               Sejak 2024, kami telah membantu lebih dari 80+ klien sebagai media
               partner untuk menunjang keberlangsungan event ataupun acara
               sehingga dapat berlangsung dengan baik.

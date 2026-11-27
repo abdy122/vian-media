@@ -18,16 +18,13 @@ export default function Footer() {
           terkini.
         </p>
         <div className="[&>a]:w-[2rem] flex gap-4 mt-4">
-          <a href="#">
+          <a href="https://www.instagram.com/vians.media" target="_blank">
             <img src={igIcon} />
           </a>
-          <a href="#">
-            <img src={fbIcon} />
-          </a>
-          <a href="#">
+          <a href="https://www.youtube.com/@viansmedia" target="_blank">
             <img src={youtubeIcon} />
           </a>
-          <a href="#">
+          <a href="https://www.tiktok.com/@vians.media" target="_blank">
             <img src={titktokIcon} />
           </a>
         </div>
