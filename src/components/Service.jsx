@@ -74,7 +74,7 @@ export default function Service() {
       </div>
       <button
         onClick={() => navigate("/Layanan")}
-        className="py-[0.5rem] px-8 bg-blue-400 text-white font-bold"
+        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] hover:bg-[#1e76c3] hover:text-white md:w-[15%] text-[1.3rem]"
       >
         Selengkapnya
       </button>
