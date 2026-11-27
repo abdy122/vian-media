@@ -24,15 +24,15 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
   return (
-    <header>
+    <header className="sticky top-0 z-50">
       <nav
-        className={` flex justify-between px-6 fixed w-full items-center transition-all duration-300 z-50 ${
+        className={` flex justify-between px-6  w-full items-center transition-all duration-300 ${
           isScrolled
             ? "navbar"
             : "py-6 bg-black border-b-[1px] border-[#dede]  "
         }`}
       >
-        <a href="#" className="md:ml-auto">
+        <Link to="/" className="md:ml-auto">
           <img
             src="/src/assets/icon/Logo-Putih.png"
             alt="Logo"
@@ -40,7 +40,7 @@ export default function Header() {
               isScrolled ? "w-14 md:w-[90px]" : "w-20 md:w-[120px]"
             }`}
           />
-        </a>
+        </Link>
         <ul
           className={`${
             isOpen ? "flex" : "hidden"
