@@ -4,15 +4,15 @@ import LogoPutih from "../assets/icon/Gemini_Generated_Image_l5tf2vl5tf2vl5tf.jp
 
 export default function Hero() {
   return (
-    <section className="hero-section bg-black w-full h-[100vh] bg-center bg-cover bg-fixed flex flex-col  items-center px-4">
-      <div className="md:ml-8 z-10 text-amber-50 mt-28">
+    <section className="hero-section bg-black w-full h-[820px] md:h-[875px] flex flex-col items-center px-4">
+      <div className="md:ml-8 z-10 text-amber-50">
         <img
           src={LogoPutih}
           className="w-[100%] mx-auto mt-4 md:h-auto md:w-100ch "
         />
         <div className="md:flex md:justify-between ">
           <div className="md:flex md:flex-col md:justify-end">
-            <h1 className="text-8 font-[300] font-custom-sora uppercase md:w-[55ch] md:text-[1.5rem] w-full text-center md:text-left  ">
+            <h1 className=" font-[300] font-custom-sora uppercase md:w-[55ch] md:text-[1.5rem] w-full text-center md:text-left mt-6 md:mt-0 ">
               Vians Media adalah rumah produksi berbasis di Kupang, NTT, yang
               bergerak di bidang jasa live streaming, video kreatif, dan
               pengembangan konten. Kami bukan sekadar penyedia jasa, tapi rekan
@@ -48,6 +48,7 @@ export default function Hero() {
                 src={heroImage}
                 alt="Vians Media Hero"
                 className="w-full h-auto object-cover block md:w-[100%]"
+                loading="lazy"
               />
             </div>
           </div>
