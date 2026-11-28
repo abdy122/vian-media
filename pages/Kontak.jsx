@@ -5,7 +5,7 @@ export default function Kontak() {
   return (
     <>
       <Header />
-      {/* <Footer /> */}
+      <Footer />
     </>
   );
 }

@@ -2,7 +2,10 @@ import sonyPMW from "../assets/image/sony pmw.jpg";
 import Mtrack from "../assets/image/maudio.jpg";
 import ligthing from "../assets/image/gordox.jpg";
 import asus from "../assets/image/asustuf.jpg";
+import { useNavigate } from "react-router-dom";
 export default function Peralatan() {
+  const navigate = useNavigate();
+
   return (
     <section className=" p-8 flex flex-col gap-4 md:w-[92%] items-center mx-auto">
       <h1 className="font-poppins text-3xl font-extrabold text-center">

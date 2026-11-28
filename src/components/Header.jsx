@@ -42,7 +42,7 @@ export default function Header() {
         <ul
           className={`${
             isOpen ? "flex" : "hidden"
-          } md:flex flex-col md:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute md:static ${
+          } md:flex flex-col md:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute md:static  ${
             isScrolled ? "top-16" : "top-20"
           } left-0 w-full md:w-auto bg-black/90 md:bg-transparent py-6 md:py-0 md:mx-auto md:items-center transition-all duration-300`}
         >
@@ -64,7 +64,9 @@ export default function Header() {
           <li>
             <Link to="/Profil">Profil</Link>
           </li>
-          <BookingBtn />
+          <li>
+            <BookingBtn />
+          </li>
         </ul>
         <button
           type="button"
