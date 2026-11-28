@@ -10,7 +10,7 @@ export default function Hero() {
           className="md:w-[250px] w-[230px] mx-auto md:mx-0"
         />
         <h1 className="text-4xl font-sora font-extrabold uppercase md:w-[22ch] md:text-[3rem] w-full text-center md:text-left  ">
-          Selamat Datang di Website Resmi Vians Media Kupang
+          Selamat Datang di Website Resmi Vians Media NTT
         </h1>
         <BookingBtn />
       </div>
