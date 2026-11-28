@@ -3,6 +3,7 @@ import Hero from "../src/components/Hero";
 import Banner from "../src/components/Banner";
 import Service from "../src/components/Service";
 import Footer from "../src/components/Footer";
+import Peralatan from "../src/components/Peralatan";
 
 export default function Beranda() {
   return (
@@ -11,6 +12,7 @@ export default function Beranda() {
       <Hero />
       <Banner />
       <Service />
+      <Peralatan />
       <Footer />
     </>
   );

@@ -77,13 +77,12 @@ a {
   @apply duration-300 ease-in transition-all;
 }
 
-/* .hero-section {
+.hero-section {
   background-image: url(/src/assets/image/hero-image1.jpg);
   background-position: center;
   background-size: cover;
-  background-attachment: fixed;
-  width: 100%;
   height: 100vh;
+  background-attachment: fixed;
 }
 .hero-section::before {
   content: "";
@@ -103,8 +102,8 @@ a {
   height: 100%;
   opacity: 0.4;
   z-index: 0;
-} */
-.navbar {
+}
+*/ .navbar {
   background: var(--gradient-bg);
   padding: 1rem;
 }
@@ -113,21 +112,19 @@ a {
 }
 
 .service-card {
-  @apply bg-white w-[85%] h-[300px] flex flex-col text-left px-10 justify-center rounded-2xl shadow-2xl hover:bg-black hover:text-white duration-300 transition-all ease-in gap-8 font-custom-poppins py-4;
+  @apply bg-white p-8 w-fit h-[300px] flex flex-col text-left justify-center rounded-2xl gap-8 shadow-2xl hover:bg-black hover:text-white duration-300 transition-all ease-in font-poppins;
 }
 .service-card h1 {
   @apply text-3xl font-bold;
 }
 .service-card p {
-  @apply text-[1.1rem] w-[25ch];
+  @apply text-[1.2rem] w-[28ch];
 }
-.service-card h3 {
-  @apply text-left text-red-500;
+.service-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
-.service-card div {
-  @apply flex flex-col gap-4;
-}
-
 /* ACHIEVMENT COMPONENTS */
 .achieve-section h2 {
   @apply text-5xl md:text-7xl;

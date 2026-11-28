@@ -1,16 +1,22 @@
 import { useNavigate } from "react-router-dom";
-import { useEffect, useRef } from "react";
+import ArrowTop from "../assets/icon/arrow-up-right-duotone-svgrepo-com.svg";
 
 export default function Service() {
   const navigate = useNavigate();
 
   return (
     <section className="flex flex-col gap-6 items-center py-8 ">
-      <h1 className="text-[3rem] font-bold poppins-custom-bold ">Layanan</h1>
+      <h1 className="text-[2.5rem] font-extrabold font-Poppins ">Layanan</h1>
       <div className="flex flex-col w-full items-center gap-6 md:flex-row md:w-[90%] ">
-        <div className="service-card">
-          <h3>(01)</h3>
-          <div>
+        <div className="service-card group">
+          <div className="flex justify-between">
+            <p className="text-red-500">(01)</p>
+            <img
+              src={ArrowTop}
+              className="w-8 invert-100 group-hover:invert-0 "
+            />
+          </div>
+          <div className="service-card-content">
             <h1>Produksi Video</h1>
             <p>
               Layanan produksi video profesional untuk iklan, konten digital,
@@ -18,9 +24,15 @@ export default function Service() {
             </p>
           </div>
         </div>
-        <div className="service-card">
-          <h3>(02)</h3>
-          <div>
+        <div className="service-card group">
+          <div className="flex justify-between">
+            <p className="text-red-500">(02)</p>
+            <img
+              src={ArrowTop}
+              className="w-8 invert-100 group-hover:invert-0 "
+            />
+          </div>
+          <div className="service-card-content">
             <h1>Live Streaming</h1>
             <p>
               Solusi live streaming berkualitas tinggi untuk event, webinar,
@@ -28,9 +40,15 @@ export default function Service() {
             </p>
           </div>
         </div>
-        <div className="service-card">
-          <h3>(03)</h3>
-          <div>
+        <div className="service-card group">
+          <div className="flex justify-between">
+            <p className="text-red-500">(01)</p>
+            <img
+              src={ArrowTop}
+              className="w-8 invert-100 group-hover:invert-0 "
+            />
+          </div>
+          <div className="service-card-content">
             <h1>Feedpage</h1>
             <p>
               Manajemen konten media sosial profesional untuk meningkatkan
@@ -38,10 +56,16 @@ export default function Service() {
             </p>
           </div>
         </div>
-        <div className="service-card bg-[url(assets/image/hero-image-1.jpg)] primary-dark-">
-          <h3>(04)</h3>
-          <div>
-            <h1>Editing</h1>
+        <div className="service-card group">
+          <div className="flex justify-between">
+            <p className="text-red-500">(01)</p>
+            <img
+              src={ArrowTop}
+              className="w-8 invert-100 group-hover:invert-0 "
+            />
+          </div>
+          <div className="service-card-content">
+            <h1>Editing </h1>
             <p>
               Layanan editing video dan audio profesional untuk hasil yang
               memukau dan berkualitas tinggi.
@@ -51,7 +75,7 @@ export default function Service() {
       </div>
       <button
         onClick={() => navigate("/Layanan")}
-        className="py-[0.5rem] px-8 bg-blue-400 text-white font-bold"
+        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] hover:bg-[#1e76c3] hover:text-white md:w-[15%] text-[1.3rem]"
       >
         Selengkapnya
       </button>
