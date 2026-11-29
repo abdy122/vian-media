@@ -3,13 +3,13 @@ import LogoPutih from "../assets/icon/LOGO.png";
 
 export default function Hero() {
   return (
-    <section className="hero-section flex flex-col px-4 justify-center items-center">
-      <div className="flex flex-col z-10 text-white gap-4 md:mr-auto md:ml-16 mb-auto mt-40 md:my-auto ">
+    <section className="hero-section flex flex-col px-6 md:px-12 lg:px-16 justify-center items-center">
+      <div className="flex flex-col z-10 text-white gap-4 md:mx-auto lg:mr-auto lg:ml-16 my-auto md:max-w-[620px] lg:max-w-none">
         <img
           src={LogoPutih}
-          className="md:w-[250px] w-[230px] mx-auto md:mx-0"
+          className="w-[230px] md:w-[250px] mx-auto lg:mx-0"
         />
-        <h1 className="text-4xl font-sora font-extrabold uppercase md:w-[22ch] md:text-[3rem] w-full text-center md:text-left  ">
+        <h1 className="text-4xl md:text-[2.8rem] lg:text-[3rem] font-sora font-extrabold uppercase w-full md:w-[20ch] lg:w-[22ch] text-center lg:text-left  ">
           Selamat Datang di Website Resmi Vians Media NTT
         </h1>
         <BookingBtn />

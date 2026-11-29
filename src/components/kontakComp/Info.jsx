@@ -3,7 +3,7 @@ import telpIcon from "../../assets/icon/phone-svgrepo-com.svg";
 import mailIcon from "../../assets/icon/mail-svgrepo-com.svg";
 export default function Info() {
   return (
-    <div className="w-[80%] mx-auto  p-8">
+    <div className="w-[90%] md:w-[45%] mx-auto p-6 md:p-8">
       <h2 className="text-4xl font-bold ">Informasi Kontak</h2>
       <div className="flex flex-col gap-4 md:flex-row mt-6">
         <div className="w-fit p-4 bg-blue-400 rounded-4xl">

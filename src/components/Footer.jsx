@@ -9,10 +9,10 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="w-full h-fit bg-black font-custom-poppins flex flex-col gap-4  text-left justify-center px-8 py-16 md:flex-row md:px-24">
-      <div className="md:flex md:flex-col md:gap-6">
+    <footer className="w-full h-fit bg-black font-custom-poppins flex flex-col gap-8 text-left justify-center px-6 py-12 md:px-12 lg:flex-row lg:px-24 lg:py-16">
+      <div className="md:flex md:flex-col md:gap-6 lg:max-w-[420px]">
         <h2 className="text-3xl text-white uppercase">Vians Media</h2>
-        <p className="text-white md:w-[70ch]">
+        <p className="text-white md:w-[50ch] lg:w-[70ch]">
           Partner kreatif profesional untuk solusi media terbaik. Kami
           berkomitmen memberikan layanan berkualitas tinggi dengan peralatan
           terkini.
@@ -29,7 +29,7 @@ export default function Footer() {
           </a>
         </div>
       </div>
-      <div className="grid grid-cols-2 gap-8 mt-8 md:grid-cols-3 md:gap-0 md:w-[800px]">
+      <div className="grid grid-cols-2 gap-8 mt-8 md:grid-cols-3 md:gap-10 md:w-full lg:w-[800px] lg:mt-0">
         <ul className="links [&>li]:flex [&>li]:flex-col [&>li]:gap-8">
           <h3 className="text-2xl text-white relative inline-block">
             Quick Links

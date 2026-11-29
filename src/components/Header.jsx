@@ -53,7 +53,7 @@ export default function Header() {
         }
         className="relative flex justify-between px-6 w-full items-center transition-all duration-300 z-50"
       >
-        <Link to="/" className="md:ml-auto">
+        <Link to="/" className="lg:ml-auto">
           <img
             src="/src/assets/icon/Logo-Putih.png"
             alt="Logo"
@@ -65,9 +65,9 @@ export default function Header() {
         <ul
           className={`${
             isOpen ? "flex" : "hidden"
-          } md:flex flex-col md:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute md:static ${
+          } lg:flex flex-col lg:flex-row gap-4 font-bold text-amber-50 items-center nav-links absolute lg:static ${
             showNavbarStyle ? "top-16" : "top-20"
-          } left-0 w-full md:w-auto bg-black/90 md:bg-transparent py-6 md:py-0 md:mx-auto md:items-center transition-all duration-300`}
+          } left-0 w-full lg:w-auto bg-black/90 lg:bg-transparent py-6 lg:py-0 lg:mx-auto lg:items-center transition-all duration-300`}
         >
           <li>
             <Link to="/">Beranda</Link>
@@ -95,7 +95,7 @@ export default function Header() {
           type="button"
           onClick={toggleMenu}
           aria-expanded={isOpen}
-          className="hamburger-btn block w-[1.5rem] md:hidden"
+          className="hamburger-btn block w-[1.5rem] lg:hidden"
         >
           <img
             src={isOpen ? closeIcon : menuIcon}

@@ -6,13 +6,13 @@ export default function Booking() {
     <>
       <Header />
 
-      <p className="text-center mt-16 px-8 mb-0 text-2xl md:w-[45ch] mx-auto font-poppins font-extrabold">
+      <p className="text-center mt-12 md:mt-16 px-6 md:px-8 mb-0 text-xl md:text-2xl md:w-[55ch] lg:w-[45ch] mx-auto font-poppins font-extrabold">
         Isi formulir di bawah ini untuk memesan layanan kami. Kami akan
         menghubungi Anda dalam 1x24 jam untuk konfirmasi booking.
       </p>
-      <main className="bg-white p-8 w-full font-poppins">
-        <div className="w-[100%] flex flex-col [&_input]:border-[1px] [&_input]:border-[1px] [&_input]:px-2 [&_input]:mb-4 shadow-2xl pl-8 py-8 [&_input]:rounded-[10px] md:w-[50%] md:mx-auto [&_label]:font-bold ">
-          <div className="md:grid md:grid-cols-2 md:mx-auto md:w-[95%]  ">
+      <main className="bg-white p-6 md:p-8 w-full font-poppins">
+        <div className="w-full md:w-[85%] lg:w-[50%] mx-auto flex flex-col [&_input]:border [&_input]:px-3 [&_input]:mb-4 shadow-2xl px-6 md:px-8 py-8 [&_input]:rounded-[10px] [&_label]:font-bold">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 md:w-full lg:w-[95%] lg:mx-auto">
             <div>
               <label htmlFor="name">
                 Nama Lengkap <span className="text-red-500">*</span>
@@ -53,7 +53,7 @@ export default function Booking() {
               <select
                 name="paket-select"
                 required
-                className="w-[90%] border-[1px] h-10 mb-4 rounded-[10px]"
+                className="w-[90%] border h-10 mb-4 rounded-[10px]"
               >
                 <option value="">Pilih layanan yang diinginkan</option>
                 <option value="livestreaming">Live Streaming</option>
@@ -77,10 +77,10 @@ export default function Booking() {
               <input type="time" required className="w-[90%] h-10" />
             </div>
           </div>
-          <div className="md:mx-auto md:w-[70%]">
+          <div className="md:mx-auto w-full md:w-[95%] lg:w-[70%]">
             <label htmlFor="detail">Detail Kebutuhan</label>
             <textarea
-              className="border-[1px] w-[90%] px-2 h-[200px] mb-4 rounded-[10px] "
+              className="border w-[90%] px-2 h-50 mb-4 rounded-[10px] "
               name="detail"
               placeholder="Deskripsikan kebutuhan secara detail (Tujuan, durasi, lokasi, dll"
             ></textarea>

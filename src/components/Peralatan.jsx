@@ -7,17 +7,18 @@ export default function Peralatan() {
   const navigate = useNavigate();
 
   return (
-    <section className=" p-8 flex flex-col gap-4 md:w-[92%] items-center mx-auto">
-      <h1 className="font-poppins text-3xl font-extrabold text-center">
+    <section className="p-6 md:p-8 flex flex-col gap-6 md:w-[92%] items-center mx-auto">
+      <h1 className="font-poppins text-3xl md:text-4xl font-extrabold text-center">
         Peralatan Yang digunakan
       </h1>
 
-      <div className="flex flex-col gap-8 md:flex-row">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full items-stretch">
         {/* EQUIPMENT CARD 1 */}
-        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-fit h-fit rounded-2xl">
-          <div className="w-full h-[270px] border-b-[1px]">
-            <img src={sonyPMW} className=" w-50% h-[220px] mx-auto mt-12" />
-          </div>
+        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
+          <img
+            src={sonyPMW}
+            className="w-[80%] max-w-[220px] h-[220px] object-contain mx-auto mt-8 md:mt-12"
+          />
           <div className="p-4">
             <h2 className="text-[1.5rem] font-bold">Kamera 4K Profesional</h2>
             <p>
@@ -32,11 +33,11 @@ export default function Peralatan() {
         </div>
 
         {/* EQUIPMENT CARD 2 */}
-        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-fit h-fit rounded-2xl ">
-          <div className="w-full h-[50%] border-b-[1px] bg-[#fdba15]">
+        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
+          <div className="w-full h-[270px] border-b-[1px] bg-[#fdba15]">
             <img
               src={Mtrack}
-              className="overflow-hidden  w-full h-[220px] mt-12"
+              className="overflow-hidden w-full h-[220px] object-contain mt-12"
             />
           </div>
           <div className="p-4">
@@ -52,11 +53,11 @@ export default function Peralatan() {
         </div>
 
         {/* EQUIPMENT CARD 3 */}
-        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-fit h-fit rounded-2xl">
+        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
           <div className="w-full h-[270px] border-b-[1px]">
             <img
               src={ligthing}
-              className="overflow-hidden  w-50% mx-auto h-[220px] mt-12"
+              className="overflow-hidden w-[80%] max-w-[220px] mx-auto h-[220px] object-contain mt-12"
             />
           </div>
           <div className="p-4">
@@ -73,11 +74,11 @@ export default function Peralatan() {
         </div>
 
         {/* EQUIPMENT CARD 4 */}
-        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-fit h-fit rounded-2xl">
-          <div className="w-full h-[50%] border-b-[1px] mt-[3.2rem]">
+        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
+          <div className="w-full h-[270px] border-b-[1px] flex items-center justify-center">
             <img
               src={asus}
-              className="overflow-hidden  w-30% h-[150px] mx-auto mt-12 mb-4"
+              className="overflow-hidden w-[70%] max-w-[220px] h-[150px] object-contain"
             />
           </div>
           <div className="p-4">
@@ -95,7 +96,7 @@ export default function Peralatan() {
       </div>
       <button
         onClick={() => navigate("/Peralatan")}
-        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] hover:bg-[#1e76c3] hover:text-white md:w-[15%] text-[1.3rem]"
+        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] sm:w-[40%] md:w-[35%] lg:w-[15%] hover:bg-[#1e76c3] hover:text-white text-[1.2rem] md:text-[1.3rem]"
       >
         Selengkapnya
       </button>
