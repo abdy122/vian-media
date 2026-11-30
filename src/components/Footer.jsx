@@ -9,14 +9,16 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="w-full h-fit bg-black font-custom-poppins flex flex-col gap-8 text-left justify-center px-6 py-12 md:px-12 lg:flex-row lg:px-24 lg:py-16">
+    <footer className="w-full h-fit bg-black font-custom-poppins flex flex-col gap-8 text-left justify-between px-6 py-12 md:px-12 lg:flex-row lg:px-24 lg:py-16">
       <div className="md:flex md:flex-col md:gap-6 lg:max-w-[420px]">
-        <h2 className="text-3xl text-white uppercase">Vians Media</h2>
-        <p className="text-white md:w-[50ch] lg:w-[70ch]">
-          Partner kreatif profesional untuk solusi media terbaik. Kami
-          berkomitmen memberikan layanan berkualitas tinggi dengan peralatan
-          terkini.
-        </p>
+        <div className="mr-auto">
+          <h2 className="text-3xl text-white uppercase">Vians Media</h2>
+          <p className="text-white md:w-[30ch] lg:w-[70ch]">
+            Partner kreatif profesional untuk solusi media terbaik. Kami
+            berkomitmen memberikan layanan berkualitas tinggi dengan peralatan
+            terkini.
+          </p>
+        </div>
         <div className="[&>a]:w-[2rem] flex gap-4 mt-4">
           <a href="https://www.instagram.com/vians.media" target="_blank">
             <img src={igIcon} />
