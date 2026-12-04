@@ -157,3 +157,25 @@ footer p img {
 footer p {
   @apply mt-4 text-white flex italic;
 }
+
+/* PROFIL PAGE STYLE DESIGN */
+
+.misi-point div {
+  @apply flex gap-4;
+}
+.misi-point div p {
+  @apply text-[1.3rem];
+}
+
+.misi-point {
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #ff512f, #dd2476) 1;
+}
+.visi-point {
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #ff512f, #dd2476) 1;
+}
+.about-point {
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #ff512f, #dd2470) 1;
+}

@@ -6,7 +6,7 @@ export default function BookingBtn() {
   return (
     <button
       onClick={() => navigate("/Booking")}
-      className="py-[0.8rem] px-4 bg-[#1e76c3] text-amber-50 z-10 font-custom-poppins font-bold mt-4 w-full md:w-[fit-content] rounded-[25px] font-bold mb-4 lg:mx-auto"
+      className="py-[0.8rem] px-4 bg-[#1e76c3] text-amber-50 z-10 font-custom-poppins font-bold mt-4 w-full md:w-[fit-content] rounded-[25px] font-bold mb-4"
     >
       <p className="flex justify-center gap-2">
         Booking Sekarang <img src={Arrow} width={24} />
