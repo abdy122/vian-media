@@ -2,10 +2,48 @@ import sonyPMW from "../assets/image/sony pmw.jpg";
 import Mtrack from "../assets/image/maudio.jpg";
 import ligthing from "../assets/image/gordox.jpg";
 import asus from "../assets/image/asustuf.jpg";
+import EquipmentCard from "./ui/EquipmentCard";
 import { useNavigate } from "react-router-dom";
 export default function Peralatan() {
   const navigate = useNavigate();
-
+  const card = [
+    {
+      id: 1,
+      image: sonyPMW,
+      title: "Kamera 4K Profesional",
+      description:
+        "Kamera resolusi tinggi dengan lensa premium untuk hasil gambar yang tajam dan jernih.",
+      name: "Sony PMW 200",
+      spesifications: "4K HDR",
+    },
+    {
+      id: 2,
+      image: Mtrack,
+      title: "Audio Recording Kit",
+      description:
+        "Set perekam audio profesional untuk kualitas suara yang jernih tanpa noise.",
+      name: "MTRACK DUO Soundcard",
+      spesifications: "",
+    },
+    {
+      id: 3,
+      image: ligthing,
+      title: "Lighting Setup",
+      description:
+        "Peralatan lighting profesional untuk pencahayaan yang sempurna dalam berbagai kondisi.",
+      name: "Godox Studio",
+      spesifications: "with Lighting Stand",
+    },
+    {
+      id: 4,
+      image: asus,
+      title: "Workstation Editing",
+      description:
+        "Workstation khusus editing dengan spesifikasi tinggi untuk proses pascaproduksi.",
+      name: "Asus Tuf",
+      spesifications: "Ryzen 7 8GB RAM",
+    },
+  ];
   return (
     <section className="p-6 md:p-8 flex flex-col gap-6 md:w-[92%] items-center mx-auto">
       <h1 className="font-poppins text-3xl md:text-4xl font-extrabold text-center">
@@ -13,86 +51,17 @@ export default function Peralatan() {
       </h1>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full items-stretch">
-        {/* EQUIPMENT CARD 1 */}
-        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
-          <img
-            src={sonyPMW}
-            className="w-[80%] max-w-[220px] h-[220px] object-contain mx-auto mt-8 md:mt-12"
+        {card.map((equipment) => (
+          <EquipmentCard
+            key={equipment.id}
+            id={equipment.id}
+            image={equipment.image}
+            title={equipment.title}
+            desc={equipment.description}
+            name={equipment.name}
+            spec={equipment.spesifications}
           />
-          <div className="p-4">
-            <h2 className="text-[1.5rem] font-bold">Kamera 4K Profesional</h2>
-            <p>
-              Kamera resolusi tinggi dengan lensa premium untuk hasil gambar
-              yang tajam dan jernih.
-            </p>
-            <div className="flex justify-between text-blue-400 font=bold">
-              <p>Sony PMW 200</p>
-              <p>4K HDR</p>
-            </div>
-          </div>
-        </div>
-
-        {/* EQUIPMENT CARD 2 */}
-        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
-          <div className="w-full h-[270px] border-b-[1px] bg-[#fdba15]">
-            <img
-              src={Mtrack}
-              className="overflow-hidden w-full h-[220px] object-contain mt-12"
-            />
-          </div>
-          <div className="p-4">
-            <h2 className="text-[1.5rem] font-bold">Audio Recording Kit</h2>
-            <p>
-              Set perekam audio profesional untuk kualitas suara yang jernih
-              tanpa noise.
-            </p>
-            <div className="flex justify-between text-blue-400 font=bold">
-              <p>MTRACK DUO Soundcard</p>
-            </div>
-          </div>
-        </div>
-
-        {/* EQUIPMENT CARD 3 */}
-        <div className=" font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
-          <div className="w-full h-[270px] border-b-[1px]">
-            <img
-              src={ligthing}
-              className="overflow-hidden w-[80%] max-w-[220px] mx-auto h-[220px] object-contain mt-12"
-            />
-          </div>
-          <div className="p-4">
-            <h2 className="text-[1.5rem] font-bold">Lighting Setup</h2>
-            <p>
-              Peralatan lighting profesional untuk pencahayaan yang sempurna
-              dalam berbagai kondisi.
-            </p>
-            <div className="flex justify-between text-blue-400 font=bold">
-              <p>Godox Studio</p>
-              <p>with Lighting Stand</p>
-            </div>
-          </div>
-        </div>
-
-        {/* EQUIPMENT CARD 4 */}
-        <div className="font-poppins flex flex-col items-center gap-2 shadow-2xl w-full h-full rounded-2xl">
-          <div className="w-full h-[270px] border-b-[1px] flex items-center justify-center">
-            <img
-              src={asus}
-              className="overflow-hidden w-[70%] max-w-[220px] h-[150px] object-contain"
-            />
-          </div>
-          <div className="p-4">
-            <h2 className="text-[1.5rem] font-bold">Workstation Editing</h2>
-            <p>
-              Workstation khusus editing dengan spesifikasi tinggi untuk proses
-              pascaproduksi.
-            </p>
-            <div className="flex justify-between text-blue-400 font=bold">
-              <p>Asus Tuf</p>
-              <p>Ryzen 7 8GB RAM</p>
-            </div>
-          </div>
-        </div>
+        ))}
       </div>
       <button
         onClick={() => navigate("/Peralatan")}
