@@ -1,4 +1,4 @@
-import BookingBtn from "./BookingBtn";
+import Button from "./ui/Button";
 import LogoPutih from "../assets/icon/LOGO.png";
 
 export default function Hero() {
@@ -12,7 +12,7 @@ export default function Hero() {
         <h1 className="text-4xl md:text-[2.8rem] lg:text-[3rem] font-sora font-extrabold uppercase w-full md:w-[20ch] lg:w-[22ch] text-center lg:text-left  ">
           Selamat Datang di Website Resmi Vians Media NTT
         </h1>
-        <BookingBtn />
+        <Button link="/Booking" name="Booking Sekarang" />
       </div>
     </section>
   );

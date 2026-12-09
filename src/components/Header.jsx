@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import BookingBtn from "./BookingBtn";
+import Button from "../components/ui/Button";
 import menuIcon from "../assets/icon/hamburger.png";
 import closeIcon from "../assets/icon/close.png";
 import { Link, useLocation } from "react-router-dom";
@@ -88,7 +88,7 @@ export default function Header() {
             <Link to="/Profil">Profil</Link>
           </li>
           <li>
-            <BookingBtn />
+            <Button link="/Booking" name="Booking Sekarang" />
           </li>
         </ul>
         <button

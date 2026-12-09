@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import ArrowTop from "../assets/icon/arrow-up-right-duotone-svgrepo-com.svg";
 import ServiceCard from "./ui/ServiceCard";
+import Button from "./ui/Button";
 
 export default function Service() {
   const navigate = useNavigate();
@@ -44,13 +45,8 @@ export default function Service() {
             serviceDesc={service.desc}
           />
         ))}
+        <Button link="/Layanan" name="Selengkapnya" />
       </div>
-      <button
-        onClick={() => navigate("/Layanan")}
-        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] sm:w-[40%] md:w-[35%] lg:w-[15%] hover:bg-[#1e76c3] hover:text-white text-[1.2rem] md:text-[1.3rem]"
-      >
-        Selengkapnya
-      </button>
     </section>
   );
 }

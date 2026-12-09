@@ -4,6 +4,7 @@ import ligthing from "../assets/image/gordox.jpg";
 import asus from "../assets/image/asustuf.jpg";
 import EquipmentCard from "./ui/EquipmentCard";
 import { useNavigate } from "react-router-dom";
+import Button from "./ui/Button";
 export default function Peralatan() {
   const navigate = useNavigate();
   const card = [
@@ -63,12 +64,7 @@ export default function Peralatan() {
           />
         ))}
       </div>
-      <button
-        onClick={() => navigate("/Peralatan")}
-        className="p-4 text-black font-bold border-2 border-blue-400 rounded-[40px] w-[80%] sm:w-[40%] md:w-[35%] lg:w-[15%] hover:bg-[#1e76c3] hover:text-white text-[1.2rem] md:text-[1.3rem]"
-      >
-        Selengkapnya
-      </button>
+      <Button link="/Peralatan" name="Selengkapnya" />
     </section>
   );
 }
