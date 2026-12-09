@@ -33,9 +33,9 @@ export default function Service() {
     },
   ];
   return (
-    <section className="flex flex-col gap-6 items-center py-8 ">
+    <section className="flex flex-col gap-6 items-center py-8 px-8 ">
       <h1 className="text-[2.5rem] font-extrabold font-Poppins ">Layanan</h1>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 w-[90%] mx-auto items-stretch gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 w-full mx-auto items-stretch gap-6 lg:w-[90%]">
         {card.map((service) => (
           <ServiceCard
             key={service.num}
@@ -45,8 +45,8 @@ export default function Service() {
             serviceDesc={service.desc}
           />
         ))}
-        <Button link="/Layanan" name="Selengkapnya" />
       </div>
+      <Button link="/Layanan" name="Selengkapnya" />
     </section>
   );
 }
