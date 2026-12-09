@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Footer from "../src/components/Footer";
 import Header from "../src/components/Header";
+import BackgroundTitle from "../src/components/ui/BackgroundTitle";
 
 import founder1 from "../src/assets/image/vicky.jpg";
 import founder2 from "../src/assets/image/vicky1.jpg";
@@ -49,22 +50,12 @@ export default function Profil() {
       <Header />
 
       <main className="min-h-screen bg-slate-50 font-custom-poppins">
-        <section className="relative overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-blue-700 px-6 py-16 text-white md:py-24">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-          <div className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-cyan-400/10 blur-3xl" />
-          <div className="relative mx-auto max-w-6xl text-center">
-            <span className="mb-4 inline-block rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold tracking-wide">
-              Tentang Kami
-            </span>
-            <h1 className="text-4xl font-poppins font-black md:text-6xl">
-              Profil VIANS MEDIA
-            </h1>
-            <p className="mx-auto mt-5 max-w-3xl text-base text-blue-100 md:text-lg">
-              Kenali perjalanan, visi, misi, dan founder yang membangun ruang
-              kreatif media profesional di Kupang, Nusa Tenggara Timur.
-            </p>
-          </div>
-        </section>
+        <BackgroundTitle
+          coTitle="Tentang Kami"
+          mainTitle="Profil VIANS MEDIA"
+          desc=" Kenali perjalanan, visi, misi, dan founder yang membangun ruang
+              kreatif media profesional di Kupang, Nusa Tenggara Timur."
+        />
 
         <section className="mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-16">
           <article className="grid overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-lg lg:grid-cols-[1fr_280px]">

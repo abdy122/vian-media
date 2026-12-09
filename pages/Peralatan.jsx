@@ -2,108 +2,8 @@ import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Footer from "../src/components/Footer";
 import Header from "../src/components/Header";
-
-import sonyPmw from "../src/assets/image/sony pmw.jpg";
-import sonyA6700 from "../src/assets/image/sonya6.jpg";
-import sonyLens from "../src/assets/image/sony50mm.jpg";
-import sigmaLens from "../src/assets/image/sigma18.jpg";
-import takaraMic from "../src/assets/image/takara.jpg";
-import mAudio from "../src/assets/image/maudio.jpg";
-import takaraTripod from "../src/assets/image/takarahydro.jpg";
-import godox from "../src/assets/image/gordox.jpg";
-import accsoonVideo from "../src/assets/image/akson.jpg";
-import djiMini from "../src/assets/image/djimini.jpg";
-import djiGimbal from "../src/assets/image/djirs3.jpg";
-import accsoonCom from "../src/assets/image/accsooncomose.jpg";
-import asusLaptop from "../src/assets/image/asustuf.jpg";
-import switcher from "../src/assets/image/6.jpg";
-
-const equipment = [
-  {
-    name: "Sony PMW 200",
-    category: "kamera",
-    image: sonyPmw,
-    specs: 'Professional camcorder, 1/2.8" Exmor CMOS, Full HD',
-  },
-  {
-    name: "Sony a6700 Mirrorless Camera",
-    category: "kamera",
-    image: sonyA6700,
-    specs: "APS-C Mirrorless, 26MP, 4K 120p, AI Autofocus",
-  },
-  {
-    name: "Sony E 50mm f1.8 OSS Lens",
-    category: "lensa",
-    image: sonyLens,
-    specs: "Prime lens, f/1.8 aperture, Optical SteadyShot",
-  },
-  {
-    name: "Sigma 18-50mm f2.8 DC DN",
-    category: "lensa",
-    image: sigmaLens,
-    specs: "Zoom lens, constant f/2.8, for Sony E mount",
-  },
-  {
-    name: "Takara Intro X3 Digital Wireless Mic",
-    category: "audio",
-    image: takaraMic,
-    specs: "Dual wireless microphone with charging case",
-  },
-  {
-    name: "M-audio MTRACK DUO Soundcard",
-    category: "audio",
-    image: mAudio,
-    specs: "USB audio interface, 2-in/2-out, 48kHz",
-  },
-  {
-    name: "Takara Hydro B18 Tripod",
-    category: "stabilizer",
-    image: takaraTripod,
-    specs: "Professional video tripod with fluid head",
-  },
-  {
-    name: "Godox Studio Flash Starter Pack",
-    category: "lighting",
-    image: godox,
-    specs: "Studio lighting kit with lightstand",
-  },
-  {
-    name: "Accsoon CineView SE",
-    category: "kamera",
-    image: accsoonVideo,
-    specs: "Wireless video transmission system",
-  },
-  {
-    name: "DJI Mini 3 with RC Remote",
-    category: "kamera",
-    image: djiMini,
-    specs: "Compact drone with 4K camera",
-  },
-  {
-    name: "DJI RS3 Mini",
-    category: "stabilizer",
-    image: djiGimbal,
-    specs: "Compact 3-axis gimbal stabilizer",
-  },
-  {
-    name: "Accsoon COMO SE 4R",
-    category: "audio",
-    image: accsoonCom,
-    specs: "Wireless intercom system (1 host, 4 remotes)",
-  },
-  {
-    name: "ASUS TUF A15 FA506NCR",
-    category: "kamera",
-    image: asusLaptop,
-    specs: "Ryzen 7, 8GB RAM, 512GB SSD, RTX3050",
-  },
-  {
-    name: "SWITCHER CUSTOM",
-    category: "kamera",
-    image: switcher,
-    specs: "Custom video switcher system",
-  },
-];
+import BackgroundTitle from "../src/components/ui/BackgroundTitle";
+import equipment from "../data/equipment.json";
 
 const categories = [
   ["semua", "Semua Kategori"],
@@ -145,21 +45,12 @@ export default function Peralatan() {
       <Header />
 
       <main className="min-h-screen bg-slate-50 font-custom-poppins">
-        <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-blue-950 to-blue-700 px-6 py-16 md:py-24">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-          <div className="relative mx-auto max-w-6xl text-center text-white">
-            <span className="mb-4 inline-block rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold tracking-wide">
-              Rental &amp; Production Support
-            </span>
-            <h1 className="text-4xl font-poppins font-black md:text-6xl">
-              Peralatan Profesional
-            </h1>
-            <p className="mx-auto mt-5 max-w-3xl text-base text-blue-100 md:text-lg">
-              Sewa peralatan fotografi dan videografi berkualitas tinggi dengan
-              kondisi terbaik untuk kebutuhan produksi Anda.
-            </p>
-          </div>
-        </section>
+        <BackgroundTitle
+          coTitle="Rental & Production Support"
+          mainTitle="Peralatan Profesional"
+          desc="Sewa peralatan fotografi dan videografi berkualitas tinggi dengan
+              kondisi terbaik untuk kebutuhan produksi Anda."
+        />
 
         <section className="mx-auto max-w-6xl px-4 py-8 md:px-6 md:py-12">
           <div className="rounded-2xl bg-white p-4 shadow-lg md:p-6">

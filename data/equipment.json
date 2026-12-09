@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Sony PMW 200",
+    "category": "kamera",
+    "image": "../src/assets/image/sony pmw.jpg",
+    "specs": "Professional camcorder, 1/2.8\" Exmor CMOS, Full HD"
+  },
+  {
+    "name": "Sony a6700 Mirrorless Camera",
+    "category": "kamera",
+    "image": "../src/assets/image/sonya6.jpg",
+    "specs": "APS-C Mirrorless, 26MP, 4K 120p, AI Autofocus"
+  },
+  {
+    "name": "Sony E 50mm f1.8 OSS Lens",
+    "category": "lensa",
+    "image": "../src/assets/image/sony50mm.jpg",
+    "specs": "Prime lens, f/1.8 aperture, Optical SteadyShot"
+  },
+  {
+    "name": "Sigma 18-50mm f2.8 DC DN",
+    "category": "lensa",
+    "image": "../src/assets/image/sigma18.jpg",
+    "specs": "Zoom lens, constant f/2.8, for Sony E mount"
+  },
+  {
+    "name": "Takara Intro X3 Digital Wireless Mic",
+    "category": "audio",
+    "image": "../src/assets/image/takara.jpg",
+    "specs": "Dual wireless microphone with charging case"
+  },
+  {
+    "name": "M-audio MTRACK DUO Soundcard",
+    "category": "audio",
+    "image": "../src/assets/image/maudio.jpg",
+    "specs": "USB audio interface, 2-in/2-out, 48kHz"
+  },
+  {
+    "name": "Takara Hydro B18 Tripod",
+    "category": "stabilizer",
+    "image": "../src/assets/image/takarahydro.jpg",
+    "specs": "Professional video tripod with fluid head"
+  },
+  {
+    "name": "Godox Studio Flash Starter Pack",
+    "category": "lighting",
+    "image": "../src/assets/image/gordox.jpg",
+    "specs": "Studio lighting kit with lightstand"
+  },
+  {
+    "name": "Accsoon CineView SE",
+    "category": "kamera",
+    "image": "../src/assets/image/akson.jpg",
+    "specs": "Wireless video transmission system"
+  },
+  {
+    "name": "DJI Mini 3 with RC Remote",
+    "category": "kamera",
+    "image": "../src/assets/image/djimini.jpg",
+    "specs": "Compact drone with 4K camera"
+  },
+  {
+    "name": "DJI RS3 Mini",
+    "category": "stabilizer",
+    "image": "../src/assets/image/djirs3.jpg",
+    "specs": "Compact 3-axis gimbal stabilizer"
+  },
+  {
+    "name": "Accsoon COMO SE 4R",
+    "category": "audio",
+    "image": "../src/assets/image/accsooncomose.jpg",
+    "specs": "Wireless intercom system (1 host, 4 remotes)"
+  },
+  {
+    "name": "ASUS TUF A15 FA506NCR",
+    "category": "kamera",
+    "image": "../src/assets/image/asustuf.jpg",
+    "specs": "Ryzen 7, 8GB RAM, 512GB SSD, RTX3050"
+  },
+  {
+    "name": "SWITCHER CUSTOM",
+    "category": "kamera",
+    "image": "../src/assets/image/6.jpg",
+    "specs": "Custom video switcher system"
+  }
+]

@@ -2,7 +2,9 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import Header from "../src/components/Header";
 import Footer from "../src/components/Footer";
-
+import Label from "../src/components/ui/Label";
+import Input from "../src/components/ui/Input";
+import BackgroundTitle from "../src/components/ui/BackgroundTitle";
 const serviceOptions = [
   "Live Streaming",
   "Video Dokumentasi",
@@ -31,21 +33,12 @@ export default function Booking() {
       <Header />
 
       <main className="min-h-screen bg-slate-50 font-custom-poppins">
-        <section className="relative overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-blue-700 px-6 py-16 text-white md:py-20">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-          <div className="relative mx-auto max-w-6xl text-center">
-            <span className="mb-4 inline-block rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">
-              Booking Produksi
-            </span>
-            <h1 className="text-4xl font-poppins font-black md:text-6xl">
-              Booking Sekarang
-            </h1>
-            <p className="mx-auto mt-5 max-w-2xl text-base text-blue-100 md:text-lg">
-              Lengkapi kebutuhan Anda dan tim kami akan menghubungi Anda dalam
-              waktu 1x24 jam.
-            </p>
-          </div>
-        </section>
+        <BackgroundTitle
+          coTitle="Booking Produksi"
+          mainTitle="Booking Sekarang"
+          desc="Lengkapi kebutuhan Anda dan tim kami akan menghubungi Anda dalam
+              waktu 1x24 jam."
+        />
 
         <section className="mx-auto max-w-6xl px-4 py-8 md:px-6 md:py-12">
           <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
@@ -68,60 +61,35 @@ export default function Booking() {
 
               <div className="grid gap-5 md:grid-cols-2">
                 <div>
-                  <label
-                    htmlFor="booking-name"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Nama Lengkap <span className="text-red-500">*</span>
-                  </label>
-                  <input
+                  <Label labelName="Nama Lengkap" htmlFor="booking-name" />
+                  <Input
                     id="booking-name"
                     name="name"
                     type="text"
-                    required
                     placeholder="Contoh: Vicky Nakmofa"
-                    className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
                   />
                 </div>
                 <div>
-                  <label
-                    htmlFor="booking-email"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Email <span className="text-red-500">*</span>
-                  </label>
-                  <input
+                  <Label labelName="Email" htmlFor="booking-email" />
+                  <Input
                     id="booking-email"
                     name="email"
                     type="email"
-                    required
                     placeholder="nama@email.com"
-                    className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
                   />
                 </div>
                 <div>
-                  <label
-                    htmlFor="booking-phone"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Nomor Telepon <span className="text-red-500">*</span>
-                  </label>
-                  <input
+                  <Label labelName="No Telepon" htmlFor="booking-phone" />
+                  <Input
                     id="booking-phone"
                     name="phone"
                     type="tel"
                     required
                     placeholder="Contoh: 081234567890"
-                    className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
                   />
                 </div>
                 <div>
-                  <label
-                    htmlFor="booking-service"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Paket Layanan <span className="text-red-500">*</span>
-                  </label>
+                  <Label labelName="Paket Layanan" htmlFor="booking-service" />
                   <select
                     id="booking-service"
                     name="service"
@@ -144,34 +112,12 @@ export default function Booking() {
                   </select>
                 </div>
                 <div>
-                  <label
-                    htmlFor="booking-date"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Tanggal Booking <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    id="booking-date"
-                    name="date"
-                    type="date"
-                    required
-                    className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                  />
+                  <Label labelName="Tanggal Booking" htmlFor="booking-date" />
+                  <Input id="booking-date" name="date" type="date" />
                 </div>
                 <div>
-                  <label
-                    htmlFor="booking-time"
-                    className="mb-2 block text-sm font-bold text-slate-800"
-                  >
-                    Waktu Booking <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    id="booking-time"
-                    name="time"
-                    type="time"
-                    required
-                    className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                  />
+                  <Label labelName="Waktu Booking" htmlFor="booking-date" />
+                  <Input id="booking-time" name="time" type="time" />
                 </div>
               </div>
 

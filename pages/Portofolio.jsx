@@ -2,113 +2,8 @@ import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Footer from "../src/components/Footer";
 import Header from "../src/components/Header";
-
-const portfolioItems = [
-  {
-    title: "Maranatha Cup 2026",
-    category: "Olahraga",
-    date: "11—12 November 2026",
-    description:
-      "Liputan turnamen futsal Maranatha Cup 2026, mencakup babak 16 besar hingga pertandingan final beserta dokumentasi momen utama.",
-    videoId: "HLvNOXBNQPg",
-  },
-  {
-    title: "Pernikahan Jemy & Vhany",
-    category: "Pernikahan",
-    date: "6—7 November 2026",
-    description:
-      "Dokumentasi pernikahan Jemy dan Vhany, mencakup rangkaian pemberkatan nikah dan resepsi dalam satu karya portofolio.",
-    videoId: "wdKTdMYTUYQ",
-  },
-  {
-    title: "Pelantikan DPD PAPPRI NTT 2025—2030",
-    category: "Organisasi",
-    date: "5 November 2026",
-    description:
-      "Liputan pelantikan dan pengukuhan Dewan Pengurus Daerah PAPPRI NTT periode 2025—2030.",
-    videoId: "uZYbA6Z-VNM",
-  },
-  {
-    title: "Final 24 Musik Festival 2026",
-    category: "Musik",
-    date: "30 Oktober 2026",
-    description:
-      "Dokumentasi final 24 Musik Festival 2026, menangkap penampilan, suasana panggung, dan antusiasme penonton.",
-    videoId: "qbyAFIjD3I0",
-  },
-  {
-    title: "Diray Cup 10 — PlayStation Tournament",
-    category: "Komunitas",
-    date: "24—25 Oktober 2026",
-    description:
-      "Liputan turnamen PlayStation Diray Cup 10 selama dua hari, mencakup pertandingan, aktivitas peserta, dan momen kompetisi.",
-    videoId: "F__3GI5CcbY",
-  },
-  {
-    title: "SLB Negeri Pembina Kupang",
-    category: "Pendidikan",
-    date: "23 Oktober 2026",
-    description:
-      "Produksi dokumentasi kegiatan dan profil SLB Negeri Pembina Kupang sebagai bentuk liputan pendidikan di Kupang.",
-    videoId: "nqr9TCZJaDU",
-  },
-  {
-    title: "Diskusi Publik: Free Trade Zone RI—Timor Leste",
-    category: "Komunitas",
-    date: "14 September 2026",
-    description:
-      "Liputan diskusi publik mengenai peluang dan tantangan Free Trade Zone antara Indonesia dan Timor Leste.",
-    videoId: "kwSrndtWuAw",
-  },
-  {
-    title: "Diamond Fight Sport Vol. 4",
-    category: "Olahraga",
-    date: "Agustus 2026",
-    description:
-      "Liputan menyeluruh Diamond Fight Sport Vol. 4, mencakup face-to-face atlet, program Diamond Go to School, dan rangkaian persiapan pertandingan.",
-    videoId: "UdOjppHj4zE",
-  },
-  {
-    title: "Ulang Tahun Pertama VIANS MEDIA",
-    category: "Organisasi",
-    date: "5 Juli 2026",
-    description:
-      "Konten spesial yang merefleksikan perjalanan satu tahun VIANS MEDIA dalam membangun karya dan kolaborasi kreatif.",
-    videoId: "O3yfRRkw47w",
-  },
-  {
-    title: "Sesawi Heritage Festival 2025",
-    category: "Festival",
-    date: "5—7 September 2025",
-    description:
-      "Liputan tiga hari Sesawi Heritage Festival 2025 yang menampilkan budaya, komunitas, pertunjukan, dan kegiatan festival.",
-    videoId: "Gj5GQGCJk4Q",
-  },
-  {
-    title: "Pernikahan Novi & Mon",
-    category: "Pernikahan",
-    date: "11 Oktober 2025",
-    description:
-      "Produksi dokumentasi pernikahan Novi dan Mon melalui konsep Morning Express dengan dokumentasi momen penting.",
-    videoId: "QDiQOEfj3b0",
-  },
-  {
-    title: "Diamond Fight Sport Vol. 3",
-    category: "Olahraga",
-    date: "11 November 2025",
-    description:
-      "Highlight pertarungan Karin versus Elis dalam ajang Diamond Fight Sport Vol. 3.",
-    videoId: "YkEjccmtaq8",
-  },
-  {
-    title: "Behind the Scene: Jarak Berbeda The Series",
-    category: "Produksi",
-    date: "14 Juni 2024",
-    description:
-      "Dokumentasi proses produksi dan aktivitas behind-the-scene pembuatan Jarak Berbeda The Series.",
-    videoId: "31kRpaJULlc",
-  },
-];
+import BackgroundTitle from "../src/components/ui/BackgroundTitle";
+import portfolioItems from "../data/portofolioItems.json";
 
 const categories = [
   "Semua",
@@ -151,23 +46,13 @@ export default function Portofolio() {
       <Header />
 
       <main className="min-h-screen bg-slate-50 font-custom-poppins">
-        <section className="relative overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-blue-700 px-6 py-16 text-white md:py-24">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-          <div className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-cyan-400/10 blur-3xl" />
-          <div className="relative mx-auto max-w-6xl text-center">
-            <span className="mb-4 inline-block rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold tracking-wide">
-              Selected Projects
-            </span>
-            <h1 className="text-4xl font-poppins font-black md:text-6xl">
-              Portofolio & Liputan Event
-            </h1>
-            <p className="mx-auto mt-5 max-w-3xl text-base text-blue-100 md:text-lg">
-              Dokumentasi karya VIANS MEDIA dari liputan YouTube dan aktivitas
+        <BackgroundTitle
+          coTitle="Selected Project"
+          mainTitle="Portofolio & Liputan Event"
+          desc="Dokumentasi karya VIANS MEDIA dari liputan YouTube dan aktivitas
               Instagram dalam bidang olahraga, musik, organisasi, pendidikan,
-              festival, serta acara spesial.
-            </p>
-          </div>
-        </section>
+              festival, serta acara spesial."
+        />
 
         <section className="mx-auto max-w-6xl px-4 py-8 md:px-6 md:py-12">
           <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">

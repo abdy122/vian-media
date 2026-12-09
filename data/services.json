@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Live Streaming",
+    "category": "livestreaming",
+    "image": "../src/assets/image/service1.jpeg",
+    "description": "Solusi siaran langsung berkualitas untuk konser, seminar, webinar, acara sekolah, dan berbagai event lainnya.",
+    "features": ["Multi-camera", "Monitoring live", "Streaming ke platform"]
+  },
+  {
+    "name": "Video Dokumentasi",
+    "category": "video",
+    "image": "../src/assets/image/service-2.jpeg",
+    "description": "Pengambilan gambar dokumenter dan profil yang sinematik untuk kegiatan, perusahaan, organisasi, serta acara spesial.",
+    "features": [
+      "Konsep & sinopsis",
+      "Pengambilan gambar",
+      "Editing profesional"
+    ]
+  },
+  {
+    "name": "Fotografi Profesional",
+    "category": "fotografi",
+    "image": "../src/assets/image/service3.jpeg",
+    "description": "Layanan fotografi komersial, acara, produk, dan portrait dengan hasil tajam serta pencahayaan yang memukau.",
+    "features": ["Konsep kreatif", "Peralatan profesional", "Retouching foto"]
+  },
+  {
+    "name": "Produksi Konten",
+    "category": "produksi",
+    "image": "../src/assets/image/service4.jpeg",
+    "description": "Produksi konten podcast, series, dan media digital yang dikemas sesuai identitas serta tujuan audiens Anda.",
+    "features": ["Perencanaan konsep", "Produksi & rekam", "Post-production"]
+  },
+  {
+    "name": "Paket Kombo",
+    "category": "kombo",
+    "image": "../src/assets/image/service5.jpeg",
+    "description": "Paket terintegrasi yang menggabungkan dokumentasi foto dan video untuk liputan acara yang lebih lengkap.",
+    "features": ["Foto + video", "Tim produksi", "Dokumentasi lengkap"]
+  },
+  {
+    "name": "Paket Bundling",
+    "category": "bundling",
+    "image": "../src/assets/image/hero-image2.jpeg",
+    "description": "Solusi hemat dan fleksibel untuk kebutuhan produksi, penyewaan peralatan, editing, serta distribusi konten.",
+    "features": ["Harga lebih hemat", "Paket fleksibel", "Tim & peralatan"]
+  }
+]

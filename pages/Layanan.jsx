@@ -2,68 +2,8 @@ import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Footer from "../src/components/Footer";
 import Header from "../src/components/Header";
-
-import liveImage from "../src/assets/image/service1.jpeg";
-import videoImage from "../src/assets/image/service-2.jpeg";
-import photographyImage from "../src/assets/image/service3.jpeg";
-import productionImage from "../src/assets/image/service4.jpeg";
-import comboImage from "../src/assets/image/service5.jpeg";
-import bundlingImage from "../src/assets/image/hero-image2.jpeg";
-
-const services = [
-  {
-    name: "Live Streaming",
-    category: "livestreaming",
-    image: liveImage,
-    description:
-      "Solusi siaran langsung berkualitas untuk konser, seminar, webinar, acara sekolah, dan berbagai event lainnya.",
-    features: ["Multi-camera", "Monitoring live", "Streaming ke platform"],
-  },
-  {
-    name: "Video Dokumentasi",
-    category: "video",
-    image: videoImage,
-    description:
-      "Pengambilan gambar dokumenter dan profil yang sinematik untuk kegiatan, perusahaan, organisasi, serta acara spesial.",
-    features: [
-      "Konsep & sinopsis",
-      "Pengambilan gambar",
-      "Editing profesional",
-    ],
-  },
-  {
-    name: "Fotografi Profesional",
-    category: "fotografi",
-    image: photographyImage,
-    description:
-      "Layanan fotografi komersial, acara, produk, dan portrait dengan hasil tajam serta pencahayaan yang memukau.",
-    features: ["Konsep kreatif", "Peralatan profesional", "Retouching foto"],
-  },
-  {
-    name: "Produksi Konten",
-    category: "produksi",
-    image: productionImage,
-    description:
-      "Produksi konten podcast, series, dan media digital yang dikemas sesuai identitas serta tujuan audiens Anda.",
-    features: ["Perencanaan konsep", "Produksi & rekam", "Post-production"],
-  },
-  {
-    name: "Paket Kombo",
-    category: "kombo",
-    image: comboImage,
-    description:
-      "Paket terintegrasi yang menggabungkan dokumentasi foto dan video untuk liputan acara yang lebih lengkap.",
-    features: ["Foto + video", "Tim produksi", "Dokumentasi lengkap"],
-  },
-  {
-    name: "Paket Bundling",
-    category: "bundling",
-    image: bundlingImage,
-    description:
-      "Solusi hemat dan fleksibel untuk kebutuhan produksi, penyewaan peralatan, editing, serta distribusi konten.",
-    features: ["Harga lebih hemat", "Paket fleksibel", "Tim & peralatan"],
-  },
-];
+import BackgroundTitle from "../src/components/ui/BackgroundTitle";
+import services from "../data/services.json";
 
 const categories = [
   ["semua", "Semua Kategori"],
@@ -108,22 +48,12 @@ export default function Layanan() {
       <Header />
 
       <main className="min-h-screen bg-slate-50 font-custom-poppins">
-        <section className="relative overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-blue-700 px-6 py-16 text-white md:py-24">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-          <div className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-cyan-400/10 blur-3xl" />
-          <div className="relative mx-auto max-w-6xl text-center">
-            <span className="mb-4 inline-block rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold tracking-wide">
-              Creative Production Service
-            </span>
-            <h1 className="text-4xl font-poppins font-black md:text-6xl">
-              Layanan Profesional Kami
-            </h1>
-            <p className="mx-auto mt-5 max-w-3xl text-base text-blue-100 md:text-lg">
-              Solusi kreatif berkualitas tinggi untuk produksi video, siaran
-              langsung, fotografi, dan kebutuhan media Anda.
-            </p>
-          </div>
-        </section>
+        <BackgroundTitle
+          coTitle="  Creative Production Service"
+          mainTitle="Layanan Profesional Kami"
+          desc="Solusi kreatif berkualitas tinggi untuk produksi video, siaran
+              langsung, fotografi, dan kebutuhan media Anda."
+        />
 
         <section className="mx-auto max-w-6xl px-4 py-8 md:px-6 md:py-12">
           <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-lg md:p-6">
