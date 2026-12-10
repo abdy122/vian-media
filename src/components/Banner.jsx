@@ -1,4 +1,3 @@
-import Achievments from "./Achievments";
 import LogoVians from "../assets/icon/LOGO.png";
 import { Link } from "react-router-dom";
 export default function Banner() {

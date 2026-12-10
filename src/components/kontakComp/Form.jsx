@@ -2,6 +2,7 @@ import { useState } from "react";
 import Label from "../ui/Label";
 import Input from "../ui/Input";
 import Button from "../ui/Button";
+import SuccessInfo from "../ui/SuccessInfo";
 export default function Form() {
   const [submitted, setSubmitted] = useState(false);
 
@@ -76,12 +77,7 @@ export default function Form() {
       </div>
 
       {submitted && (
-        <div
-          className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-700"
-          role="status"
-        >
-          Pesan Anda berhasil dikirim. Kami akan segera merespons.
-        </div>
+        <SuccessInfo message="Pesan Anda berhasil dikirim. Kami akan segera merespons." />
       )}
 
       <Button type="submit" name="Kirim Pesan Sekarang" />

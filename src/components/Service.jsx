@@ -1,11 +1,22 @@
-import { useNavigate } from "react-router-dom";
 import ArrowTop from "../assets/icon/arrow-up-right-duotone-svgrepo-com.svg";
-import ServiceCard from "./ui/ServiceCard";
 import Button from "./ui/Button";
 
-export default function Service() {
-  const navigate = useNavigate();
+function ServiceCard({ cardNumber, arrowIcon, serviceType, serviceDesc }) {
+  return (
+    <div className="service-card group">
+      <div className="flex justify-between">
+        <p className="text-red-500">({cardNumber})</p>
+        <img src={arrowIcon} className="w-8 invert-100 group-hover:invert-0 " />
+      </div>
+      <div className="service-card-content">
+        <h1>{serviceType}</h1>
+        <p>{serviceDesc}</p>
+      </div>
+    </div>
+  );
+}
 
+export default function Service() {
   const card = [
     {
       num: 1,

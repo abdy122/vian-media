@@ -1,10 +1,26 @@
 import { useState } from "react";
-import { useLocation } from "react-router-dom";
+import { data, useLocation } from "react-router-dom";
 import Header from "../src/components/Header";
 import Footer from "../src/components/Footer";
 import Label from "../src/components/ui/Label";
 import Input from "../src/components/ui/Input";
 import BackgroundTitle from "../src/components/ui/BackgroundTitle";
+import SuccessInfo from "../src/components/ui/SuccessInfo";
+import Button from "../src/components/ui/Button";
+
+function Information({ judul, data }) {
+  return (
+    <div className="border-t border-white/15 pt-4">
+      <p className="text-blue-200">{judul}</p>
+      <p className="mt-1 font-bold">{data}</p>
+    </div>
+  );
+}
+const scheduleInfo = [
+  { judul: "Telepon", data: "0821 4615 0797" },
+  { judul: "Email", data: "viansmedia@gmail.com" },
+  { judul: "Jam Layanan", data: "Senin — Sabtu, 08.00 — 17.00" },
+];
 const serviceOptions = [
   "Live Streaming",
   "Video Dokumentasi",
@@ -160,21 +176,12 @@ export default function Booking() {
               </div>
 
               {submitted && (
-                <div
-                  className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-700"
-                  role="status"
-                >
-                  Permintaan booking berhasil dikirim. Kami akan menghubungi
-                  Anda segera.
-                </div>
+                <SuccessInfo
+                  message="Permintaan booking berhasil dikirim. Kami akan menghubungi
+                  Anda Segera."
+                />
               )}
-
-              <button
-                type="submit"
-                className="mt-5 h-12 w-full rounded-xl bg-blue-700 text-sm font-black text-white shadow-lg shadow-blue-700/20 flex items-center justify-center"
-              >
-                Kirim Permintaan Booking
-              </button>
+              <Button type="submit" name="Kirim Permintaan Booking" />
             </form>
 
             <aside className="h-fit rounded-2xl bg-linear-to-br from-blue-950 to-blue-600 p-6 text-white shadow-lg">
@@ -184,18 +191,9 @@ export default function Booking() {
                 menghubungi Anda.
               </p>
               <div className="mt-6 space-y-4 text-sm">
-                <div className="border-t border-white/15 pt-4">
-                  <p className="text-blue-200">Telepon</p>
-                  <p className="mt-1 font-bold">0821 4615 0797</p>
-                </div>
-                <div className="border-t border-white/15 pt-4">
-                  <p className="text-blue-200">Email</p>
-                  <p className="mt-1 font-bold">viansmedia@gmail.com</p>
-                </div>
-                <div className="border-t border-white/15 pt-4">
-                  <p className="text-blue-200">Jam Layanan</p>
-                  <p className="mt-1 font-bold">Senin — Sabtu, 08.00 — 17.00</p>
-                </div>
+                {scheduleInfo.map((info) => (
+                  <Information judul={info.judul} data={info.data} />
+                ))}
               </div>
             </aside>
           </div>
