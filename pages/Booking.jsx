@@ -171,7 +171,7 @@ export default function Booking() {
 
               <button
                 type="submit"
-                className="mt-5 h-12 w-full rounded-xl bg-blue-700 text-sm font-black text-white shadow-lg shadow-blue-700/20"
+                className="mt-5 h-12 w-full rounded-xl bg-blue-700 text-sm font-black text-white shadow-lg shadow-blue-700/20 flex items-center justify-center"
               >
                 Kirim Permintaan Booking
               </button>

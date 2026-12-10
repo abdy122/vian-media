@@ -1,5 +1,7 @@
 import { useState } from "react";
-
+import Label from "../ui/Label";
+import Input from "../ui/Input";
+import Button from "../ui/Button";
 export default function Form() {
   const [submitted, setSubmitted] = useState(false);
 
@@ -20,63 +22,49 @@ export default function Form() {
 
       <div className="mt-6 grid gap-5 md:grid-cols-2">
         <div>
-          <label
+          <Label
             htmlFor="contact-name"
-            className="mb-2 block text-sm font-bold text-slate-800"
-          >
-            Nama Lengkap
-          </label>
-          <input
+            labelName="Nama Lengkap"
+            required={false}
+          />
+          <Input
             id="contact-name"
             name="name"
             type="text"
             required
             placeholder="Masukkan nama lengkap Anda"
-            className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
           />
         </div>
         <div>
-          <label
+          <Label
             htmlFor="contact-email"
-            className="mb-2 block text-sm font-bold text-slate-800"
-          >
-            Alamat Email
-          </label>
-          <input
+            labelName="Alamat Email"
+            required={false}
+          />
+          <Input
             id="contact-email"
             name="email"
             type="email"
             required
             placeholder="nama@email.com"
-            className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
           />
         </div>
       </div>
 
       <div className="mt-5">
-        <label
-          htmlFor="contact-subject"
-          className="mb-2 block text-sm font-bold text-slate-800"
-        >
-          Subjek
-        </label>
-        <input
+        <Label htmlFor="contact-subject" labelName="Subjek" required={false} />
+
+        <Input
           id="contact-subject"
           name="subject"
           type="text"
           required
           placeholder="Masukkan subjek pesan"
-          className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
         />
       </div>
 
       <div className="mt-5">
-        <label
-          htmlFor="contact-message"
-          className="mb-2 block text-sm font-bold text-slate-800"
-        >
-          Pesan
-        </label>
+        <Label htmlFor="contact-message" labelName="Pesan" required={false} />
         <textarea
           id="contact-message"
           name="message"
@@ -96,12 +84,7 @@ export default function Form() {
         </div>
       )}
 
-      <button
-        type="submit"
-        className="mt-5 h-12 w-full rounded-xl bg-blue-700 text-sm font-black text-white shadow-lg shadow-blue-700/20"
-      >
-        Kirim Pesan Sekarang
-      </button>
+      <Button type="submit" name="Kirim Pesan Sekarang" />
     </form>
   );
 }
